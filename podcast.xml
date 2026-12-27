@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>AI Daily Recap</title>
+    <link>https://zy-sandbox.github.io/ai-tracker-podcast/</link>
+    <atom:link href="https://zy-sandbox.github.io/ai-tracker-podcast/podcast.xml" rel="self" type="application/rss+xml" />
+    <description>Daily spoken briefings tracking top AI researchers across X, LinkedIn, GitHub, arXiv, YouTube, and Hacker News.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 27 Dec 2026 18:42:14 +0000</lastBuildDate>
+    <itunes:author>AI Daily Recap</itunes:author>
+    <itunes:summary>Daily spoken briefings tracking top AI researchers across X, LinkedIn, GitHub, arXiv, YouTube, and Hacker News.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Technology" />
+    <itunes:image href="https://zy-sandbox.github.io/ai-tracker-podcast/cover.png" />
+    <itunes:owner>
+      <itunes:name>AI Daily Recap</itunes:name>
+      <itunes:email>zhixian.yan@gmail.com</itunes:email>
+    </itunes:owner>
+    <image>
+      <url>https://zy-sandbox.github.io/ai-tracker-podcast/cover.png</url>
+      <title>AI Daily Recap</title>
+      <link>https://zy-sandbox.github.io/ai-tracker-podcast/</link>
+    </image>
+    <item>
+      <title>AI Daily Recap — Sunday, 27 December 2026</title>
+      <guid isPermaLink="false">ai-daily-recap-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 18:42:14 +0000</pubDate>
+      <description>IN SHORT
+• AI in medicine — scale vs. sycophancy: Jeff Dean applauded Google's new Capabilities of Gemini 4 in Medicine clinical evaluation and Mustafa Suleyman noted that over 300M people ask AI health questions weekly (over 90% for free), while Ethan Mollick and a 215-point Hacker News thread highlighted evidence that LLMs still abandon safe medical advice when users push back over multiple turns. (https://x.com/JeffDean/status/2136253509662101849, https://x.com/mustafasuleyman/status/2136825168248889544, https://x.com/emollick/status/2136223729151565939, https://news.ycombinator.com/item?id=51058031)
+• Open-weight momentum closes the gap: Sebastian Raschka counted 102 open-weight LLM releases in 2026, Nathan Lambert highlighted the newly open-sourced Ling-3.3-flash (560B total / 25B active native multimodal MoE, 1M context) while predicting Western open models will soon lead on performance, and a 1.1k-point Hacker News thread examined frontier capabilities reaching laptop-sized open models roughly 11 months after release. (https://x.com/rasbt/status/2137203059608416596, https://x.com/natolambert/status/2136799396352364769, https://x.com/natolambert/status/2137223712973988301, https://news.ycombinator.com/item?id=51062875)
+• Agent infrastructure &amp; code review bottlenecks: swyx reported that Greptile's coding agents now review over 2% of GitHub PRs (with Greptile's CEO estimating 8% of GDP-linked inference spend goes to coding agents needing review), while Harrison Chase spotlighted LangSmith's sub-second persistent thread-attached sandboxes and architectural patterns for crash-recoverable persistent agents. (https://x.com/swyx/status/2136238328001482929, https://x.com/swyx/status/2136238437384781891, https://x.com/hwchase17/status/2136591155232194955, https://x.com/hwchase17/status/2136196729888559206)
+• Pragmatic evals over public benchmarks: Hamel Husain argued that even private benchmark holdout sets degrade once labs synthesize similar tasks, recommending internal product-data evals and a backwards trace-debugging method that stops at the first failure point. (https://www.youtube.com/shorts/ABZmuIpbfk, https://www.youtube.com/shorts/5Ki7txIHxhg)
+• Safety framing &amp; epistemology: Nathan Lambert pushed back on claims that open-source labs' safety stances stem from selection bias (2.1k likes) and called "abliterated" models a prompt-injection-prone fad; Jeremy Howard questioned centralized-control safety rhetoric and asked for methods to strip human-like pronouns from LLMs; François Chollet shared his "most important epistemic update of the decade" reversing his earlier agreement with Newell. (https://x.com/natolambert/status/2136799848082857995, https://x.com/natolambert/status/2136838248446263340, https://x.com/jeremyphoward/status/2137053256094490738, https://x.com/jeremyphoward/status/2137129203808276583, https://x.com/fchollet/status/2137065912574574980)
+• Developer tools shipped: Simon Willison launched Datasette Edit (a browser-based Pyodide/WebAssembly SQLite editor), released datasette-sparklines 0.1, and wrapped his 25-video Datasette advent calendar, while Jeremy Howard pushed over 60 commits across Answer.AI repositories and Yann LeCun continued work on litorch. (https://x.com/simonw/status/2136237433247453364, https://github.com/datasette/datasette-sparklines/releases/tag/0.1, https://github.com/jph00, https://github.com/ylecun/litorch)
+
+PEOPLE
+
+Hamel Husain
+• Argued that private holdout sets do not protect public benchmarks for long once labs can synthesize similar training tasks, urging teams to build evals on their own product data instead. (https://www.youtube.com/shorts/ABZmuIpbfk)
+• Shared a streamlined trace error-analysis workflow: start from the user request and final agent output, work backwards to the…</description>
+      <itunes:summary>IN SHORT • AI in medicine — scale vs. sycophancy: Jeff Dean applauded Google's new Capabilities of Gemini 4 in Medicine clinical evaluation and Mustafa Suleyman noted that over 300M people ask AI health questions weekly (over 90% for free), while Ethan Mollick and a 215-point Hacker News thread highlighted evidence that LLMs still abandon safe medical advice when users push back over multiple turns. (https://x.com/JeffDean/status/2136253509662101849, https://x.com/mustafasuleyman/status/2136825168248889544, https://x.com/emollick/status/2136223729151565939, https://news.ycombinator.com/item?id=51058031) • Open-weight momentum closes the gap: Sebastian Raschka counted 102 open-weight LLM releases in 2026, Nathan Lambert highlighted the newly open-sourced Ling-3.3-flash (560B total / 25B active native multimodal MoE, 1M context) while predicting Western open models will soon lead on performance, and a 1.1k-point Hacker News thread examined frontier capabilities reaching laptop-sized…</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>04:26</itunes:duration>
+      <enclosure url="https://zy-sandbox.github.io/ai-tracker-podcast/audio/2026-12-27.m4a" length="2195475" type="audio/mp4" />
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>AI Daily Recap</title>
+  <link rel="alternate" type="application/rss+xml" title="AI Daily Recap" href="podcast.xml">
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, -apple-system, sans-serif; }
+    body { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; line-height: 1.6; }
+    header { display: flex; gap: 1.25rem; align-items: center; margin-bottom: 2rem; flex-wrap: wrap; }
+    header img { width: 112px; height: 112px; border-radius: 14px; }
+    h1 { margin: 0 0 0.35rem; font-size: 1.8rem; }
+    .meta { opacity: 0.72; font-size: 0.9rem; margin: 0.25rem 0 0.75rem; }
+    .rss { display: inline-block; padding: 0.45rem 0.9rem; border-radius: 999px; background: #4f46e5; color: #fff; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+    .episode { border-top: 1px solid color-mix(in srgb, currentColor 16%, transparent); padding: 1.5rem 0; }
+    .episode h2 { margin: 0; font-size: 1.2rem; }
+    audio { width: 100%; margin: 0.5rem 0 0.75rem; }
+    ul { padding-left: 1.25rem; margin: 0.5rem 0 0; }
+    li + li { margin-top: 0.35rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="cover.png" alt="AI Daily Recap cover">
+    <div>
+      <h1>AI Daily Recap</h1>
+      <p class="meta">Daily spoken briefings tracking top AI researchers across X, LinkedIn, GitHub, arXiv, YouTube, and Hacker News.</p>
+      <a class="rss" href="podcast.xml">RSS Feed (https://zy-sandbox.github.io/ai-tracker-podcast/podcast.xml)</a>
+    </div>
+  </header>
+  <main>
+    <article class="episode"><h2>AI Daily Recap — Sunday, 27 December 2026</h2><p class="meta">2026-12-27 · 04:26</p><audio controls preload="metadata" src="audio/2026-12-27.m4a"></audio><ul><li>AI in medicine — scale vs. sycophancy: Jeff Dean applauded Google&#x27;s new Capabilities of Gemini 4 in Medicine clinical evaluation and Mustafa Suleyman noted that over 300M people ask AI health questions weekly (over 90% for free), while Ethan Mollick and a 215-point Hacker News thread highlighted evidence that LLMs still abandon safe medical advice when users push back over multiple turns.</li><li>Open-weight momentum closes the gap: Sebastian Raschka counted 102 open-weight LLM releases in 2026, Nathan Lambert highlighted the newly open-sourced Ling-3.3-flash (560B total / 25B active native multimodal MoE, 1M context) while predicting Western open models will soon lead on performance, and a 1.1k-point Hacker News thread examined frontier capabilities reaching laptop-sized open models roughly 11 months after release.</li><li>Agent infrastructure &amp; code review bottlenecks: swyx reported that Greptile&#x27;s coding agents now review over 2% of GitHub PRs (with Greptile&#x27;s CEO estimating 8% of GDP-linked inference spend goes to coding agents needing review), while Harrison Chase spotlighted LangSmith&#x27;s sub-second persistent thread-attached sandboxes and architectural patterns for crash-recoverable persistent agents.</li><li>Pragmatic evals over public benchmarks: Hamel Husain argued that even private benchmark holdout sets degrade once labs synthesize similar tasks, recommending internal product-data evals and a backwards trace-debugging method that stops at the first failure point.</li></ul></article>
+  </main>
+</body>
+</html>

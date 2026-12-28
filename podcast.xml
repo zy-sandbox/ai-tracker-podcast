@@ -6,7 +6,7 @@
     <atom:link href="https://zy-sandbox.github.io/ai-tracker-podcast/podcast.xml" rel="self" type="application/rss+xml" />
     <description>Daily spoken briefings tracking top AI researchers across X, LinkedIn, GitHub, arXiv, YouTube, and Hacker News.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 18:42:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:11:01 +0000</lastBuildDate>
     <itunes:author>AI Daily Recap</itunes:author>
     <itunes:summary>Daily spoken briefings tracking top AI researchers across X, LinkedIn, GitHub, arXiv, YouTube, and Hacker News.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -22,6 +22,28 @@
       <title>AI Daily Recap</title>
       <link>https://zy-sandbox.github.io/ai-tracker-podcast/</link>
     </image>
+    <item>
+      <title>AI Daily Recap — Monday, 28 December 2026</title>
+      <guid isPermaLink="false">ai-daily-recap-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 14:11:01 +0000</pubDate>
+      <description>IN SHORT
+• Backlash over Anthropic's safety posture and Claude Desktop: Hacker News was dominated by a 1.9k-point thread titled "Anthropic engineer confirms putting a trojan in Claude Desktop" and four threads totaling over 1.1k combined points reacting to remarks attributed to an Anthropic engineer about conditional lethal authority (plus allegations of flagging submissions on HN), while Nathan Lambert criticized Anthropic for shipping "safety" products that multiple communities find hostile enough to leave Claude and expressed hope the company listens to feedback. (https://news.ycombinator.com/item?id=51080837, https://news.ycombinator.com/item?id=51079241, https://news.ycombinator.com/item?id=51080871, https://x.com/natolambert/status/2137528999114916153, https://x.com/natolambert/status/2137533614124634599)
+• Broader safeguard debate continues: Continuing yesterday's safety-framing clash, Clément Delangue argued that many AI safeguards amount to "virtue signaling hurting the defenders more than the attackers" (quoting a reaction to Dario Amodei's 60 Minutes interview), alongside a 181-point HN thread discussing "Dedicated Cryptanalysis Safeguards for Gemini." (https://x.com/ClementDelangue/status/2137293881276555480, https://news.ycombinator.com/item?id=51074534)
+• Persistent agents move from plumbing to governance: Following his persistent-sandbox notes yesterday, Harrison Chase endorsed a 2027 prediction that persistent agents will become "teams and employees," Ethan Mollick argued that boards and independent auditors will eventually be legally pushed to run their own company-wide AI agents, and Mollick separately named the recurring failure loop where fixing A breaks B. (https://x.com/hwchase17/status/2137317869939765754, https://x.com/emollick/status/2137462722614776066, https://x.com/emollick/status/2137344989386379377)
+• Hardware and financial strain of the AI buildout: Top non-Anthropic HN threads highlighted claims that Nvidia's AI chips now consume 6–9% of global EUV lithography capacity (up from 1% in 2023; 419 points) and that AI debt insurance costs hit a record high (227 points), while swyx pointed out that HN's decade-old single-box FreeBSD server now handles 70M visits/day from humans and agents. (https://news.ycombinator.com/item?id=51073598, https://news.ycombinator.com/item?id=51077249, https://x.com/swyx/status/2137315027711643712)
+• Open-source shipping keeps humming: Jeremy Howard cut AnswerDotAI/dialoghelper 0.2.64 (a breaking change addressing dialogs by name) and AnswerDotAI/aai-coding 0.1.13 alongside 37 pushes and 8 PRs across Answer.AI and fastai repos; Yann LeCun added 5 pushes to ylecun/litorch and praised Bernhard Schölkopf's Royal Society piece; Sebastian Raschka pushed updates across LLMs-from-scratch. (https://github.com/AnswerDotAI/dialoghelper/releases/tag/0.2.64, https://github.com/AnswerDotAI/aai-coding/releases/tag/0.1.13, https://github.com/jph00, https://github.com/ylecun/litorch, https://www.linkedin.com/in/yann-lecun/recent-activity/all/, https://github.com/rasbt)
+
+PEOPLE
+
+Jeremy Howard
+• Released AnswerDotAI/dialoghelper 0.2.64 with a breaking change to address dialogs by name when running cells and prompts (https://github.com/AnswerDotAI/dialoghelper/pull/282). (https://github.com/AnswerDotAI/dialoghelper/releases/tag/0.2.64)
+• Released AnswerDotAI/aai-coding 0.1.13 fixing how the clikernel docs tool is distinguished from Python calls after compaction (https://github.com/AnswerDotAI/aai-coding/pull/68). (https://github.com/AnswerDotAI/aai-coding/releases/tag/0.1.13)
+• Maintained heavy GitHub output with 8 PRs and 1 issue across 7 repositories (esm-dev/modern-monaco, answerui, dialoghelper, jupygate, fastcflare, aai-coding, fastforest) plus 37 pushes across 25 repos including oxml,…</description>
+      <itunes:summary>IN SHORT • Backlash over Anthropic's safety posture and Claude Desktop: Hacker News was dominated by a 1.9k-point thread titled "Anthropic engineer confirms putting a trojan in Claude Desktop" and four threads totaling over 1.1k combined points reacting to remarks attributed to an Anthropic engineer about conditional lethal authority (plus allegations of flagging submissions on HN), while Nathan Lambert criticized Anthropic for shipping "safety" products that multiple communities find hostile enough to leave Claude and expressed hope the company listens to feedback. (https://news.ycombinator.com/item?id=51080837, https://news.ycombinator.com/item?id=51079241, https://news.ycombinator.com/item?id=51080871, https://x.com/natolambert/status/2137528999114916153, https://x.com/natolambert/status/2137533614124634599) • Broader safeguard debate continues: Continuing yesterday's safety-framing clash, Clément Delangue argued that many AI safeguards amount to "virtue signaling hurting the…</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>04:46</itunes:duration>
+      <enclosure url="https://zy-sandbox.github.io/ai-tracker-podcast/audio/2026-12-28.m4a" length="2364844" type="audio/mp4" />
+    </item>
     <item>
       <title>AI Daily Recap — Sunday, 27 December 2026</title>
       <guid isPermaLink="false">ai-daily-recap-2026-12-27</guid>

@@ -6,7 +6,7 @@
     <atom:link href="https://zy-sandbox.github.io/ai-tracker-podcast/podcast.xml" rel="self" type="application/rss+xml" />
     <description>Daily spoken briefings tracking top AI researchers across X, LinkedIn, GitHub, arXiv, YouTube, and Hacker News.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 14:11:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:06:17 +0000</lastBuildDate>
     <itunes:author>AI Daily Recap</itunes:author>
     <itunes:summary>Daily spoken briefings tracking top AI researchers across X, LinkedIn, GitHub, arXiv, YouTube, and Hacker News.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -22,6 +22,22 @@
       <title>AI Daily Recap</title>
       <link>https://zy-sandbox.github.io/ai-tracker-podcast/</link>
     </image>
+    <item>
+      <title>AI Daily Recap — Tuesday, 29 December 2026</title>
+      <guid isPermaLink="false">ai-daily-recap-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 14:06:17 +0000</pubDate>
+      <description>IN SHORT
+• Anthropic backlash intensifies across Hacker News and X: Extending yesterday's Claude Desktop controversy, five HN threads on Anthropic/Claude totaled over 4.6k combined points—spanning allegations about researchers' work and account bans (2k points), checking for a hidden device check in Claude Desktop (1k), removing a fraud-prevention test (882), a "Wall of Shame" (505), and removing a silent device-scanning feature (219)—while Nathan Lambert said switching off Claude to Gemini Neon, Antigravity, and Perplexity Computer has been "seamless," and swyx contrasted Anthropic's "2025 vs 2026 vibe shift" with claims that $ANT is up 50% from IPO at all-time highs. (https://news.ycombinator.com/item?id=51086611, https://news.ycombinator.com/item?id=51093851, https://news.ycombinator.com/item?id=51097445, https://news.ycombinator.com/item?id=51093899, https://news.ycombinator.com/item?id=51101985, https://x.com/natolambert/status/2137557746203709581, https://x.com/swyx/status/2137692204474978510, https://x.com/swyx/status/2137799644390531265)
+• Open-weight economics, architectures, and policy: Clément Delangue argued that U.S. cloud, neocloud, and inference providers profit most from open-source AI while contributing very little back (suggesting @amazon could shift that in 2027), alongside a 315-point HN debate titled "Geoffrey Hinton wants open weights banned" and Sebastian Raschka's preview of 100+ 2026 open-weight LLM releases showing GQA remains the most common attention design while MLA gains favor. (https://x.com/ClementDelangue/status/2137910314234716462, https://news.ycombinator.com/item?id=51090253, https://x.com/rasbt/status/2137562319932498005, https://www.linkedin.com/in/sebastianraschka/recent-activity/all/)
+• Agent governance and practical evals take center stage: Building on yesterday's persistent-agent theme, Harrison Chase called 2027 "the year of agent governance" (auth, permissions, connector access) and shared a raven-1-powered "Claude Code/Codex Wrapped" hack project, while Hamel Husain cautioned against writing evals for every imagined failure and advised checking model confidence scores against hand-labeled data. (https://x.com/hwchase17/status/2137708657597112398, https://x.com/hwchase17/status/2137589463870308460, https://www.linkedin.com/in/hamelhusain/recent-activity/all/, https://www.youtube.com/shorts/I5lfmLMdugA)
+• Post-gradient bets and skepticism toward hype cycles: François Chollet argued that gradient-based parametric deep learning will eventually give way to "symbolic learning" with orders-of-magnitude efficiency gains (distinct from 1970s/80s symbolic AI), while Ethan Mollick tested 32 Gartner Hype Cycle charts (1,061 dots) with Astra against HN coverage and UK job ads and found "little pattern." (https://x.com/fchollet/status/2137689281598775704, https://x.com/fchollet/status/2137696806482186391, https://x.com/emollick/status/2137568257704165653)
+• Security and platform-policy news beyond Anthropic: Hacker News also highlighted a Mistral AI breach disclosure urging users to rotate credentials, Sony adding non-opt-out AI rules to PlayStation's privacy policy, and a pushback thread asserting that every "rogue AI" incident was prompted to go rogue. (https://news.ycombinator.com/item?id=51091536, https://news.ycombinator.com/item?id=51102198, https://news.ycombinator.com/item?id=51098769)
+• Steady open-source code output: Jeremy Howard released AnswerDotAI/fastcore 2.3.47 alongside 38 pushes and 11 PRs across Answer.AI and fastai repos; swyx pushed 3 times and opened 8 PRs and 8 issues on swyxio/swyxdotio; Raschka, Lambert, and LeCun also shipped updates across LLMs-from-scratch, reasoning-from-scratch, tracked-models, rlhf-book, and litorch.…</description>
+      <itunes:summary>IN SHORT • Anthropic backlash intensifies across Hacker News and X: Extending yesterday's Claude Desktop controversy, five HN threads on Anthropic/Claude totaled over 4.6k combined points—spanning allegations about researchers' work and account bans (2k points), checking for a hidden device check in Claude Desktop (1k), removing a fraud-prevention test (882), a "Wall of Shame" (505), and removing a silent device-scanning feature (219)—while Nathan Lambert said switching off Claude to Gemini Neon, Antigravity, and Perplexity Computer has been "seamless," and swyx contrasted Anthropic's "2025 vs 2026 vibe shift" with claims that $ANT is up 50% from IPO at all-time highs. (https://news.ycombinator.com/item?id=51086611, https://news.ycombinator.com/item?id=51093851, https://news.ycombinator.com/item?id=51097445, https://news.ycombinator.com/item?id=51093899, https://news.ycombinator.com/item?id=51101985, https://x.com/natolambert/status/2137557746203709581,…</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>05:09</itunes:duration>
+      <enclosure url="https://zy-sandbox.github.io/ai-tracker-podcast/audio/2026-12-29.m4a" length="2555696" type="audio/mp4" />
+    </item>
     <item>
       <title>AI Daily Recap — Monday, 28 December 2026</title>
       <guid isPermaLink="false">ai-daily-recap-2026-12-28</guid>
